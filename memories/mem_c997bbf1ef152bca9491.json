@@ -1,0 +1,58 @@
+{
+  "claim": "agent_action",
+  "conditions": "",
+  "confidence": 0.85,
+  "content": "2026-11-28 分析霍营出六环路线时，Agent 复查发现旧脚本判定“CLEAR”不严谨：仍在用 80/120 米圆形缓冲区粗筛，未落实有向路段和转弯规则；有些候选附近仍有摄像头却被标为 CLEAR；六环交叉点识别可能漏掉共节点、桥隧等情况。因此撤回了此前“没有路线”的结论和一批绕远候选，改为只比较霍营到六环外第一节点的距离并逐条核验出环前最后几百米。",
+  "created_at": "2026-11-28T13:11:47.830000Z",
+  "derived_from": [],
+  "entities": [
+    "ent_3dbe5e3475b5f1f55a2c"
+  ],
+  "epistemic": "observed",
+  "evidence": [
+    {
+      "event_id": "evt_0ac1dfeef402b0cb3d20",
+      "quote": "有些候选附近明明还有摄像头，也不该直接叫“CLEAR”。",
+      "revision": 683,
+      "role": "assistant"
+    },
+    {
+      "event_id": "evt_0ac1dfeef402b0cb3d20",
+      "quote": "所以之前那个“没有路线”的结论和一堆绕远候选，",
+      "revision": 683,
+      "role": "assistant"
+    }
+  ],
+  "id": "mem_c997bbf1ef152bca9491",
+  "is_temporary": false,
+  "keywords": [
+    "CLEAR",
+    "圆形缓冲区",
+    "有向路段",
+    "六环交叉点",
+    "路线分析",
+    "撤回结论",
+    "analyze_routes.py"
+  ],
+  "layer": "memory",
+  "level": 0,
+  "model_version": "ark/deepseek-v4-1-flash-261017",
+  "policy_version": "extract-v3",
+  "project_id": "proj_44e381f71d50cb6ce0c0",
+  "relations": [
+    {
+      "note": "",
+      "target_id": "evt_0ac1dfeef402b0cb3d20",
+      "type": "derived_from"
+    }
+  ],
+  "revision": 1,
+  "source_agent": "openclaw@macmini-home",
+  "space": "project/proj_44e381f71d50cb6ce0c0",
+  "status": "active",
+  "status_reason": "",
+  "sync_remote": true,
+  "type": "experience",
+  "updated_at": "2026-11-28T13:12:00.690403Z",
+  "valid_to": null
+}

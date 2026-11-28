@@ -1,0 +1,62 @@
+{
+  "actor": "openclaw@macmini-home",
+  "base_revision": null,
+  "created_at": "2026-11-28T13:12:00.687648Z",
+  "id": "rev_69bf8f0573addd05a5b7",
+  "memory": {
+    "claim": "user_fact",
+    "conditions": "",
+    "confidence": 0.9,
+    "content": "用户对自用避摄像头导航的核心要求是硬约束：只接受“已知拍摄触发点为 0”的路线；如果找不到完全避开的路线，就明确放弃出行，不接受“尽量少经过摄像头”的降级方案；用户也希望尽可能借助合法小路绕行。该约束只覆盖从霍营到六环外第一个节点这一段：用户可随意办理六环外进京证（不限次数），出六环后即可正常通行，不必继续避让摄像头，也不应为此绕到二三十公里外。",
+    "created_at": "2026-11-28T13:11:47.830000Z",
+    "derived_from": [],
+    "entities": [
+      "ent_c1230d7f007b72e69523",
+      "ent_3dbe5e3475b5f1f55a2c"
+    ],
+    "epistemic": "explicit",
+    "evidence": [
+      {
+        "event_id": "evt_0ac1dfeef402b0cb3d20",
+        "quote": "我要的是从霍营能到六环外的路径，毕竟我可以随意办六环外进京证（不限次数）",
+        "revision": 683,
+        "role": "user"
+      }
+    ],
+    "id": "mem_f0b98e64350d60ddb050",
+    "is_temporary": false,
+    "keywords": [
+      "霍营",
+      "六环",
+      "六环外进京证",
+      "避摄像头",
+      "路线范围",
+      "硬约束"
+    ],
+    "layer": "memory",
+    "level": 0,
+    "model_version": "ark/deepseek-v4-1-flash-261017",
+    "policy_version": "extract-v3",
+    "project_id": "proj_44e381f71d50cb6ce0c0",
+    "relations": [
+      {
+        "note": "",
+        "target_id": "evt_0ac1dfeef402b0cb3d20",
+        "type": "derived_from"
+      }
+    ],
+    "revision": 1,
+    "source_agent": "openclaw@macmini-home",
+    "space": "project/proj_44e381f71d50cb6ce0c0",
+    "status": "active",
+    "status_reason": "",
+    "sync_remote": true,
+    "type": "decision",
+    "updated_at": "2026-11-28T13:12:00.687447Z",
+    "valid_to": null
+  },
+  "memory_id": "mem_f0b98e64350d60ddb050",
+  "policy_version": "extract-v2",
+  "reason": "新增",
+  "revision": 1
+}
