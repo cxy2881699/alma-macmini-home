@@ -1,0 +1,25 @@
+{
+  "agent_id": "openclaw@macmini-home",
+  "assistant_text": "HEARTBEAT_OK",
+  "content_hash": "c44aa339f1974b6aa4e1b9daddbe5517cf3cd68785e302dfec70406d44d8159f",
+  "cwd": "/Users/seancao/.openclaw/workspace",
+  "device_id": "dev_ed490f1b8999",
+  "event_id": "evt_2b308e81d106b76339c3",
+  "kind": "conversation",
+  "native_event_id": "b216d66d7143037829a6f1e8",
+  "occurred_at": "2026-11-28T11:15:00.096000Z",
+  "privacy_mode": "normal",
+  "project_id": "proj_44e381f71d50cb6ce0c0",
+  "received_at": "2026-11-28T11:15:00.137555Z",
+  "revision": 69,
+  "session_id": "agent:main:main",
+  "space": "project/proj_44e381f71d50cb6ce0c0",
+  "tools": [
+    {
+      "name": "exec",
+      "summary": "{\"command\":\"for f in memory/2026-11-28.md memory/2026-11-27.md; do if [ -f \\\"$f\\\" ]; then printf '%s\\\\n' \\\"--- $f ---\\\"; cat \\\"$f\\\"; else printf '%s\\\\n' \\\"--- $f MISSING ---\\\"; fi; done; printf '%s\\\\n' '--- last_reflection ---'; cat memory/.last_reflection 2>/dev/null || echo MISSING; printf '%s\\\\n'"
+    }
+  ],
+  "turn_index": 2,
+  "user_text": "Read HEARTBEAT.md if it exists (workspace context). Follow it strictly. Do not infer or repeat old tasks from prior chats. If nothing needs attention, reply HEARTBEAT_OK.\nCurrent time: Saturday, November 28th, 2026 — 3:14 AM (America/Los_Angeles)"
+}
