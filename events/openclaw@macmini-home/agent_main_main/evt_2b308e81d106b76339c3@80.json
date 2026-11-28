@@ -1,0 +1,25 @@
+{
+  "agent_id": "openclaw@macmini-home",
+  "assistant_text": "HEARTBEAT_OK",
+  "content_hash": "232938a36d97ddcff65db419d5f61504a89223f6e377f757bc851c9e99384631",
+  "cwd": "/Users/seancao/.openclaw/workspace",
+  "device_id": "dev_ed490f1b8999",
+  "event_id": "evt_2b308e81d106b76339c3",
+  "kind": "conversation",
+  "native_event_id": "b216d66d7143037829a6f1e8",
+  "occurred_at": "2026-11-28T18:28:40.449000Z",
+  "privacy_mode": "normal",
+  "project_id": "proj_44e381f71d50cb6ce0c0",
+  "received_at": "2026-11-28T18:28:40.490512Z",
+  "revision": 80,
+  "session_id": "agent:main:main",
+  "space": "project/proj_44e381f71d50cb6ce0c0",
+  "tools": [
+    {
+      "name": "exec",
+      "summary": "{\"command\":\"python3 - <<'PY'\\nfrom pathlib import Path\\nimport re\\np=Path('memory/.last_reflection')\\nprint('last_reflection:',p.read_text().strip() if p.exists() else 'missing')\\nfor p in Path('.learnings').glob('*'):\\n if not p.is_file(): continue\\n s=p.read_text(errors='replace')\\n entries=re.spl"
+    }
+  ],
+  "turn_index": 2,
+  "user_text": "Read HEARTBEAT.md if it exists (workspace context). Follow it strictly. Do not infer or repeat old tasks from prior chats. If nothing needs attention, reply HEARTBEAT_OK.\nCurrent time: Saturday, November 28th, 2026 — 10:28 AM (America/Los_Angeles)"
+}
