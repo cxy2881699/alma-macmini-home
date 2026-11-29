@@ -7,7 +7,8 @@
   "goal": "让心跳轮次在无待办时只回复 HEARTBEAT_OK，不再追加晨报等额外内容",
   "id": "ep_e94c6d0094ac27820cb3",
   "memory_ids": [
-    "mem_6ff579431fd77076c602"
+    "mem_6ff579431fd77076c602",
+    "mem_e5e48a28300ef1803220"
   ],
   "outcome": "",
   "project_id": "proj_44e381f71d50cb6ce0c0",
@@ -59,5 +60,5 @@
   ],
   "sync_remote": true,
   "title": "消除心跳轮次在 HEARTBEAT_OK 后追加晨报的违规",
-  "updated_at": "2026-11-29T01:58:44.054263Z"
+  "updated_at": "2026-11-29T02:00:59.813738Z"
 }
