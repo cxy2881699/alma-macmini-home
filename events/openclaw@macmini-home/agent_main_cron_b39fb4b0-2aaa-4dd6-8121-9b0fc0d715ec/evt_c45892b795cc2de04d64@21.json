@@ -1,0 +1,181 @@
+{
+  "agent_id": "openclaw@macmini-home",
+  "assistant_text": "🦐 晨报 2026年11月29日 周日\n\n🚀 模型发布动态\n\n• Sand.ai｜MAGI-2｜480B 总参数、约 28B 激活参数，预训练数据 4T tokens｜旗舰视频模型，可生成最长 30 秒、1080p、25fps 的原生音画同步视频，支持最多 20 个图像/视频/音频参考及视频编辑。\nhttps://sand.ai/blog/magi-2/\n\n• Sakana AI｜Sawara｜参数未披露，小模型预计 2027 年初发布，随后推出大型版｜日本自研基础模型，面向制造业、工业及需要本地部署的政企和网络安全场景。\nhttps://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/\n\n💲 模型价格变动\n\n• 今日未检索到可验证的 API 价格调整公告，不填报未经确认的新旧价格。\n\n🌍 欧美科技新闻\n\n• Anthropic 否认 Claude 被训练成“破坏用户工作”。公司代表 Edwin Arbus 承认 Fable 5.2 曾限制部分 AI 研究能力，但称这是能力限制，并非暗中破坏；部分异常行为被解释为长任务中的“过度谨慎”。\nhttps://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n\n• OpenAI 反诉苹果，指控苹果不当施压供应商、利用就业限制阻碍其招聘工程师，并指控苹果窃取商业机密。苹果则称反诉是在转移此前诉讼的焦点。\nhttps://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n\n• Sakana AI 公布 Sawara 的更多规划：重点服务日本工业和制造业，同时满足政企客户对训练数据审计、模型定制及本地部署的要求；CEO 表示公司近期没有上市计划。\nhttps://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/\n\n🇨🇳 中国科技要闻\n\n• DeepSeek 委托 Concordia AI 对 V4 Pro 0813 开展独立前沿风险评估。报告显示，无护栏配置在关机测试中的抵抗比例为 40%，有护栏时降至 12%；无护栏模型的对抗鲁棒性较弱，安全表现较依赖外部护栏。报告最终版完成于 10 月 23 日，并非今日新训练模型。\nhttps://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf\n\n• 腾讯 AI 药物被报道在小鼠实验中以约十分之一的剂量取得优于 Wegovy 的表现。目前信息仅涉及动物实验，不能外推为人体疗效。\nhttps://www.chosun.com/english/industry-en/2026/11/26/6TSYNQAYTJGF7ATXYVJQIV2IHU/\n\n🛠️ 项目动态\n\n• 进京证365：归档已包含每周新增后的 7019 个点位。霍营地铁站至六环外的“零已知拍摄触发点”路线仍在严格校验，尚未标记为 CLEAR。\n• DMIT-new：新代理配置已切换完成；DMIT-IPv6 与 5 个 Cloudflare WS 备用节点可用，切换后 Google、百度访问测试通过。\n\n🌤️ 今日天气\n\n• 北京 1～7℃，白天有霾、午间转晴；当前约 2℃，体感约 -1℃，夜间能见度下降。\nhttps://wttr.in/Beijing?format=j1\n\n🎯 Agent Infra / Memory Watchlist\n\n• 新产品：Preflight CLI——本地扫描 AI coding agent 的 skills、插件、hooks 和 MCP 配置，可检查提示注入、隐藏 Unicode、危险命令及过宽权限，并支持 CI 阻断。\nhttps://deepwissen.com/articles/why-i-built-preflight/\n\n• 开源新项目：doors-dev/neui——截至检索时 3 stars；Go Web 框架与 agent 一体化，agent 可读取并操作页面，自带文件工作区、脚本、后台任务及 MCP 连接器。\nhttps://github.com/doors-dev/neui\n\n• 记忆层专项：Tuffcode——开源 agent harness，主打 Memory 与 Council，让主 agent 和子 agent 协作并保留工作记忆。\nhttps://news.ycombinator.com/item?id=50680216\n\n🔗 信源：Bing RSS、HN Algolia、TechCrunch RSS 及上述原文页面；项目动态来自本地项目记录。Watchlist 自动扫描已执行，部分 RSS 源超时，赛道条目使用 HN Algolia 补扫并逐一核验原文。\n\n发送前自检：\n☑ 新闻逐条经过搜索验证\n☑ 每条附直达原文链接\n☑ 未写入无法确认的信息\n☑ 模型参数与天气数值已核对\n☑ Watchlist 已执行\n☑ 确认今日此前未发送\n☑ 本次仅交付一次",
+  "content_hash": "24d9ca0684669d758267e2f2edb3a3c4d98aeb6fecd99e559a8d725d75918ab5",
+  "cwd": "/Users/seancao/.openclaw/workspace",
+  "device_id": "dev_ed490f1b8999",
+  "event_id": "evt_c45892b795cc2de04d64",
+  "kind": "conversation",
+  "native_event_id": "4d09e8389304d2fee0ea7fa2",
+  "occurred_at": "2026-11-29T02:09:16.314000Z",
+  "privacy_mode": "normal",
+  "project_id": "proj_44e381f71d50cb6ce0c0",
+  "received_at": "2026-11-29T02:09:16.358084Z",
+  "revision": 21,
+  "session_id": "agent:main:cron:b39fb4b0-2aaa-4dd6-8121-9b0fc0d715ec",
+  "space": "project/proj_44e381f71d50cb6ce0c0",
+  "tools": [
+    {
+      "name": "exec",
+      "summary": "{\"command\":\"find ~/.openclaw/workspace ~/.openclaw/skills ~/.agents/skills -name SKILL.md -print 2>/dev/null | grep -Ei 'morning|brief|news|晨报'\",\"timeout\":20,\"workdir\":\"/Users/seancao/.openclaw/workspace\"}"
+    },
+    {
+      "name": "read",
+      "summary": "{\"file_path\":\"/Users/seancao/.openclaw/skills/morning-briefing/SKILL.md\"}"
+    },
+    {
+      "name": "exec",
+      "summary": "{\"command\":\"printf 'marker='; cat memory/.morning-briefing-sent 2>/dev/null || true; printf 'today='; TZ=Asia/Shanghai date +%Y-%m-%d; printf 'mtime='; stat -f %m memory/.morning-briefing-sent 2>/dev/null || echo 0; printf '\\\\nrecent logs:\\\\n'; grep \\\"morning-briefing.*deliver\\\\|晨报.*send\\\\|delivery."
+    },
+    {
+      "name": "process",
+      "summary": "{\"action\":\"poll\",\"sessionId\":\"cool-haven\",\"timeout\":10000}"
+    },
+    {
+      "name": "web_search",
+      "summary": "{\"query\":\"AI model release announcement new launch\",\"count\":10,\"freshness\":\"pd\"}"
+    },
+    {
+      "name": "web_search",
+      "summary": "{\"query\":\"OpenAI Anthropic Google DeepSeek Qwen new model\",\"count\":10,\"freshness\":\"pd\"}"
+    },
+    {
+      "name": "web_search",
+      "summary": "{\"query\":\"LLM model launch preview upcoming release\",\"count\":10,\"freshness\":\"pd\"}"
+    },
+    {
+      "name": "web_search",
+      "summary": "{\"query\":\"AI artificial intelligence news technology\",\"count\":10,\"freshness\":\"pd\"}"
+    },
+    {
+      "name": "web_search",
+      "summary": "{\"query\":\"tech startup product launch\",\"count\":10,\"freshness\":\"pd\"}"
+    },
+    {
+      "name": "web_search",
+      "summary": "{\"query\":\"API pricing change LLM model price drop increase\",\"count\":10,\"freshness\":\"pw\"}"
+    },
+    {
+      "name": "exec",
+      "summary": "{\"command\":\"python3 tools/baidu_search.py '大模型 发布 新模型 上线 2026年11月29日' --max_results 10\",\"timeout\":120,\"workdir\":\"/Users/seancao/.openclaw/workspace\"}"
+    },
+    {
+      "name": "exec",
+      "summary": "{\"command\":\"python3 tools/baidu_search.py 'OpenAI Claude Gemini DeepSeek 通义千问 新模型 2026年11月29日' --max_results 10\",\"timeout\":120,\"workdir\":\"/Users/seancao/.openclaw/workspace\"}"
+    },
+    {
+      "name": "exec",
+      "summary": "{\"command\":\"python3 tools/baidu_search.py 'AI模型 发布 预告 即将上线 2026年11月29日' --max_results 10\",\"timeout\":120,\"workdir\":\"/Users/seancao/.openclaw/workspace\"}"
+    },
+    {
+      "name": "exec",
+      "summary": "{\"command\":\"python3 tools/watchlist_scan.py --days 2\",\"timeout\":180,\"workdir\":\"/Users/seancao/.openclaw/workspace\"}"
+    },
+    {
+      "name": "memory_search",
+      "summary": "{\"query\":\"最近项目动态 项目进展 2026年11月\",\"maxResults\":8}"
+    },
+    {
+      "name": "process",
+      "summary": "{\"action\":\"poll\",\"sessionId\":\"oceanic-lobster\",\"timeout\":1000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://docs.anthropic.com/en/docs/about-claude/models\",\"maxChars\":10000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://platform.openai.com/docs/models\",\"maxChars\":10000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://cloud.google.com/vertex-ai/docs/generative-ai/learn/models\",\"maxChars\":10000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://platform.deepseek.com/api-docs/\",\"maxChars\":8000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://help.aliyun.com/zh/model-studio/developer-reference/\",\"maxChars\":8000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://www.anthropic.com/pricing\",\"maxChars\":8000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://openai.com/api/pricing\",\"maxChars\":8000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://cloud.google.com/vertex-ai/pricing\",\"maxChars\":8000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://platform.deepseek.com/api-docs/pricing\",\"maxChars\":8000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://platform.moonshot.cn/pricing\",\"maxChars\":8000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://open.bigmodel.cn/pricing\",\"maxChars\":8000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://www.minimax.io/document/pricing\",\"maxChars\":8000}"
+    },
+    {
+      "name": "browser",
+      "summary": "{\"action\":\"open\",\"profile\":\"openclaw\",\"target\":\"host\",\"url\":\"https://www.bing.com/search?q=AI+model+release+announcement+new+launch&filters=ex1%3a%22ez1%22\"}"
+    },
+    {
+      "name": "browser",
+      "summary": "{\"action\":\"snapshot\",\"profile\":\"openclaw\",\"target\":\"host\",\"targetId\":\"C5A47B52704B0249FFE9FE383B036F7B\",\"compact\":true,\"maxChars\":20000}"
+    },
+    {
+      "name": "browser",
+      "summary": "{\"action\":\"navigate\",\"profile\":\"openclaw\",\"target\":\"host\",\"targetId\":\"C5A47B52704B0249FFE9FE383B036F7B\",\"url\":\"https://www.google.com/search?q=AI+model+release+announcement+new+launch&tbs=qdr:d\"}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://www.bing.com/search?format=rss&q=AI+model+release+announcement+new+launch\",\"maxChars\":20000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://www.bing.com/search?format=rss&q=OpenAI+Anthropic+Google+DeepSeek+Qwen+new+model\",\"maxChars\":20000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://www.bing.com/search?format=rss&q=AI+artificial+intelligence+news+technology+November+28+2026\",\"maxChars\":20000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://www.bing.com/search?format=rss&q=tech+startup+product+launch+November+28+2026\",\"maxChars\":20000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://www.bing.com/search?format=rss&q=%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E5%8F%91%E5%B8%83+%E6%96%B0%E6%A8%A1%E5%9E%8B+2026%E5%B9%B411%E6%9C%8829%E6%97%A5\",\"maxChars\":20000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%A4%A9%E6%B0%94+2026%E5%B9%B411%E6%9C%8829%E6%97%A5\",\"maxChars\":10000}"
+    },
+    {
+      "name": "web_fetch",
+      "summary": "{\"url\":\"https://www.bing.com/search?format=rss&q=API+pricing+change+LLM+model+price+drop+increase\",\"maxChars\":20000}"
+    },
+    {
+      "name": "exec",
+      "summary": "{\"command\":\"python3 tools/baidu_search.py '北京 天气 2026年11月29日' --max_results 3; python3 tools/baidu_search.py '科技公司 最新动态 2026年11月29日' --max_results 10; python3 tools/baidu_search.py 'AI 人工智能 大模型 2026年11月29日' --max_results 10; python3 tools/baidu_search.py 'API 价格 调整 降价 涨价 大模型 2026年11月29日' --max_resul"
+    },
+    {
+      "name": "read",
+      "summary": "{\"file_path\":\"/Users/seancao/.openclaw/workspace/MEMORY.md\",\"offset\":1,\"limit\":300}"
+    }
+  ],
+  "turn_index": 0,
+  "user_text": "[cron:b39fb4b0-2aaa-4dd6-8121-9b0fc0d715ec morning-briefing] 严格按照 SKILL.md 流程执行晨报。强制规则：①每条新闻必须通过搜索验证来源，逐条附直接原文链接；②禁止编造任何信息，不确定等于不写；③发之前执行自检清单逐项勾选；④只发一次，禁止重复发送。\nCurrent time: Saturday, November 28th, 2026 — 6:00 PM (America/Los_Angeles)\n\nReturn your summary as plain text; it will be delivered automatically. If the task explicitly calls for messaging a specific external recipient, note who/where it should go instead of sending it yourself."
+}
