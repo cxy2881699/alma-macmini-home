@@ -1,0 +1,27 @@
+{
+  "actor": "openclaw@macmini-home",
+  "created_at": "2026-11-29T04:36:07.563088Z",
+  "episode_ids": [
+    "ep_d3235829591c93fdbe7c"
+  ],
+  "event_refs": [
+    "evt_5cbe5576d8f06b39b4f0@54"
+  ],
+  "id": "cog_b1bef771db762f6e3393",
+  "kind": "extract",
+  "memory_ids": [
+    "mem_caa8507472f3119b1296"
+  ],
+  "model_version": "ark/deepseek-v4-1-flash-261017",
+  "policy_version": "extract-v2",
+  "relation_ids": [],
+  "repository_head": "",
+  "revision_ids": [
+    "rev_f666a055bf1b618395f1"
+  ],
+  "summary": {
+    "add": 1,
+    "episode": 1
+  },
+  "sync_remote": true
+}

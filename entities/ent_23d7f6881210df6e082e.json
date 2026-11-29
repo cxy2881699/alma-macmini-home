@@ -1,0 +1,11 @@
+{
+  "aliases": [],
+  "created_at": "2026-11-29T04:36:07.553249Z",
+  "description": "北六环通道候选，有硬约束",
+  "id": "ent_23d7f6881210df6e082e",
+  "name": "纪流路",
+  "space": "project/proj_44e381f71d50cb6ce0c0",
+  "sync_remote": true,
+  "type": "component",
+  "updated_at": "2026-11-29T04:36:07.556464Z"
+}

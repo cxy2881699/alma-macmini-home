@@ -1,0 +1,73 @@
+{
+  "actor": "openclaw@macmini-home",
+  "base_revision": null,
+  "created_at": "2026-11-29T04:36:07.560200Z",
+  "id": "rev_f666a055bf1b618395f1",
+  "memory": {
+    "claim": "agent_action",
+    "conditions": "仅针对霍营到六环外第一个节点这一段，且按用户严格模式（不确定即保守）评估。",
+    "confidence": 0.8,
+    "content": "截至 2026-11-28，在 jjz365 归档数据上核查“霍营→六环外第一个节点”的候选路线后，Agent 仍未能确认任何“已知拍摄触发点为 0”的路线：G7（京新高速）、京承、立汤路等主走廊均有明确摄像头约束，回昌路、纪流路、流研所路、秦北路等北六环通道也有硬约束；部分小路候选因缺少出入口、辅路和转弯拓扑只能标为 UNVERIFIED，不能视为 CLEAR。",
+    "created_at": "2026-11-29T04:35:57.999000Z",
+    "derived_from": [],
+    "entities": [
+      "ent_ba858772521638591bc3",
+      "ent_e67c5031d20d6e5a6afa",
+      "ent_a58e0201e023f8c9c2ea",
+      "ent_e9e6c4ef4d043e8ff5ed",
+      "ent_23d7f6881210df6e082e"
+    ],
+    "epistemic": "observed",
+    "evidence": [
+      {
+        "event_id": "evt_5cbe5576d8f06b39b4f0",
+        "quote": "回昌路、纪流路、流研所路、秦北路等检查过的北六环通道，也有硬约束。",
+        "revision": 54,
+        "role": "assistant"
+      },
+      {
+        "event_id": "evt_5cbe5576d8f06b39b4f0",
+        "quote": "只能标 UNVERIFIED，不能冒充 CLEAR",
+        "revision": 54,
+        "role": "assistant"
+      }
+    ],
+    "id": "mem_caa8507472f3119b1296",
+    "is_temporary": true,
+    "keywords": [
+      "霍营",
+      "六环",
+      "CLEAR",
+      "UNVERIFIED",
+      "回昌路",
+      "立汤路",
+      "京新高速",
+      "无路线"
+    ],
+    "layer": "memory",
+    "level": 0,
+    "model_version": "ark/deepseek-v4-1-flash-261017",
+    "policy_version": "extract-v3",
+    "project_id": "proj_44e381f71d50cb6ce0c0",
+    "relations": [
+      {
+        "note": "",
+        "target_id": "evt_5cbe5576d8f06b39b4f0",
+        "type": "derived_from"
+      }
+    ],
+    "revision": 1,
+    "source_agent": "openclaw@macmini-home",
+    "space": "project/proj_44e381f71d50cb6ce0c0",
+    "status": "active",
+    "status_reason": "",
+    "sync_remote": true,
+    "type": "experience",
+    "updated_at": "2026-11-29T04:36:07.560033Z",
+    "valid_to": null
+  },
+  "memory_id": "mem_caa8507472f3119b1296",
+  "policy_version": "extract-v2",
+  "reason": "新增",
+  "revision": 1
+}
