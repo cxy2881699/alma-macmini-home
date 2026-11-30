@@ -1,0 +1,20 @@
+{
+  "agent_id": "openclaw@macmini-home",
+  "assistant_text": "",
+  "content_hash": "0988d7ee868d9faf94503098b35c248eba9a707df92f0fcd1a496dffc28a013b",
+  "cwd": "/Users/seancao/.openclaw/workspace",
+  "device_id": "dev_ed490f1b8999",
+  "event_id": "evt_f4f7d5d4553144be2b8f",
+  "kind": "conversation",
+  "native_event_id": "bdab6ba82f251a26a0c4ff5b",
+  "occurred_at": "2026-11-30T00:58:45.804000Z",
+  "privacy_mode": "normal",
+  "project_id": "proj_44e381f71d50cb6ce0c0",
+  "received_at": "2026-11-30T00:58:45.842669Z",
+  "revision": 30,
+  "session_id": "agent:main:main",
+  "space": "project/proj_44e381f71d50cb6ce0c0",
+  "tools": [],
+  "turn_index": 17,
+  "user_text": "Read HEARTBEAT.md if it exists (workspace context). Follow it strictly. Do not infer or repeat old tasks from prior chats. If nothing needs attention, reply HEARTBEAT_OK.\nCurrent time: Sunday, November 29th, 2026 — 4:57 PM (America/Los_Angeles)"
+}
